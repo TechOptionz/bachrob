@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import TopBar from "@/components/TopBar";
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
@@ -15,8 +16,14 @@ import GoogleReviews from "@/components/home/GoogleReviews";
 import Contact from "@/components/Contact";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
-import { services, site } from "@/lib/data";
+import { SITE_URL, services, site } from "@/lib/data";
 import { googleReviews } from "@/lib/reviews";
+
+/* The home page inherits title/description from the root layout; only the
+   canonical needs stating here. */
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 /**
  * Search engines read the firm's details from here rather than inferring them
@@ -29,7 +36,7 @@ const structuredData = {
   name: "Bachmann Robinson",
   description:
     "Local Ipswich accountants, auditors and registered tax agents helping individuals, businesses and self-managed super funds for more than three decades.",
-  url: "https://bachrob.com.au",
+  url: SITE_URL,
   telephone: site.phone,
   email: site.email,
   foundingDate: "1990",

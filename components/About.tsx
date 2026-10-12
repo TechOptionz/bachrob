@@ -100,7 +100,7 @@ export default function About() {
                   src="/assets/group-photo-boardroom.jpg"
                   alt="The Bachmann Robinson team"
                   fill
-                  sizes="(max-width: 900px) 100vw, 660px"
+                  sizes="(max-width: 900px) 100vw, 600px"
                   className="object-cover"
                 />
               </Parallax>

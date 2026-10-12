@@ -111,7 +111,7 @@ export default function PageHero({
                   {eyebrow}
                 </div>
                 <h1
-                  className="br-rise m-0 font-serif text-[36px] font-normal leading-[1.1] text-pretty sm:text-[44px] lg:text-[48px] xl:text-[54px]"
+                  className="br-rise-solid m-0 font-serif text-[36px] font-normal leading-[1.1] text-pretty sm:text-[44px] lg:text-[48px] xl:text-[54px]"
                   style={{ animationDelay: "110ms" }}
                 >
                   {heading}
@@ -119,7 +119,7 @@ export default function PageHero({
               </div>
               <div className="mt-5 lg:mt-0">
                 <p
-                  className="br-rise m-0 max-w-[600px] text-[16px] leading-[1.65] text-[#D5E0F0] lg:text-[17px]"
+                  className="br-rise-solid m-0 max-w-[600px] text-[16px] leading-[1.65] text-[#D5E0F0] lg:text-[17px]"
                   style={{ animationDelay: "160ms" }}
                 >
                   {intro}
@@ -176,13 +176,13 @@ export default function PageHero({
               {eyebrow}
             </div>
             <h1
-              className="br-rise m-0 mb-5 font-serif text-[36px] font-normal leading-[1.1] text-pretty text-[#1B2430] sm:text-[46px] md:text-[54px]"
+              className="br-rise-solid m-0 mb-5 font-serif text-[36px] font-normal leading-[1.1] text-pretty text-[#1B2430] sm:text-[46px] md:text-[54px]"
               style={{ animationDelay: "110ms" }}
             >
               {heading}
             </h1>
             <p
-              className="br-rise m-0 max-w-[580px] text-[17px] leading-[1.7] text-[#374151] md:text-[17px]"
+              className="br-rise-solid m-0 max-w-[580px] text-[17px] leading-[1.7] text-[#374151] md:text-[17px]"
               style={{ animationDelay: "160ms" }}
             >
               {intro}

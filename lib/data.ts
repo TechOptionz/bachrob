@@ -231,6 +231,10 @@ export const photoSlug = (name: string) =>
 /** Portrait path for a team member (800×1000, 4:5). */
 export const teamPhoto = (name: string) => `/images/team/${photoSlug(name)}.jpg`;
 
+/** Canonical origin. Vercel redirects the apex to www, so every absolute
+    URL the site emits (canonical, sitemap, structured data) uses it. */
+export const SITE_URL = "https://www.bachrob.com.au";
+
 export const site = {
   phone: "(07) 3810 1000",
   phoneHref: "tel:0738101000",

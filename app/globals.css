@@ -142,6 +142,22 @@
   animation: br-rise 560ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
 }
 
+/* Same rise, no fade — for the hero headline and lead, which are the page's
+   Largest Contentful Paint. An element that starts at opacity 0 is never an
+   LCP candidate, so fading them in pushed LCP onto a later, smaller paint. */
+@keyframes br-rise-solid {
+  from {
+    transform: translateY(16px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+.br-rise-solid {
+  animation: br-rise-solid 560ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
 /* Thin rule that draws itself in under section headings. */
 @keyframes br-rule {
   from {
@@ -230,6 +246,7 @@
   }
 
   .br-rise,
+  .br-rise-solid,
   .br-rule,
   .faq-item[open] .faq-panel {
     animation: none !important;

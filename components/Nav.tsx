@@ -68,8 +68,8 @@ export default function Nav() {
             <Image
               src="/assets/br-monogram-light.png"
               alt="Bachmann Robinson monogram"
-              width={432}
-              height={400}
+              width={32}
+              height={30}
               priority
               className="block h-[30px] w-auto"
             />

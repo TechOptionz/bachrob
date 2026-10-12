@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { Libre_Caslon_Text, Source_Sans_3 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import ChatBot from "@/components/ChatBot";
 import { chatConfig } from "@/lib/chatbot";
 import { isAleesaChatEnabled } from "@/lib/aleesa/webchat";
+import { SITE_URL } from "@/lib/data";
 import "./globals.css";
 
 const libreCaslon = Libre_Caslon_Text({
@@ -22,7 +24,7 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bachrob.com.au"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Bachmann Robinson | Accountants, Auditors & Tax Agents, Ipswich",
     template: "%s | Bachmann Robinson",
@@ -70,6 +72,7 @@ export default function RootLayout({
             the same data the pages render) is the fallback. */}
         <ChatBot config={chatConfig} live={isAleesaChatEnabled()} />
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

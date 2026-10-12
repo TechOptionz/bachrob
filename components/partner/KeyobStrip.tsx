@@ -62,7 +62,7 @@ export default function KeyobStrip() {
         rel="noopener noreferrer"
         className="inline-flex min-h-[38px] items-center bg-[#1E4B8F] px-[18px] text-[13.5px] font-bold text-white transition-opacity hover:text-white hover:opacity-90"
       >
-        Learn more
+        Learn more about KEYOB
       </a>
 
       <button

@@ -6,7 +6,7 @@
  *   x-api-key: wform_…
  *   {
  *     "formId":    "contact-form",
- *     "originUrl": "https://bachrob.com.au/contact",
+ *     "originUrl": "https://www.bachrob.com.au/contact",
  *     "fields":    { "full_name": "…", "email": "…", … }
  *   }
  *
@@ -17,6 +17,8 @@
  * cosmetic. Everything else is carried through onto the lead's notes.
  */
 
+import { SITE_URL } from "@/lib/data";
+
 const TIMEOUT_MS = 15_000;
 
 const PATH = "/api/v1/integrations/website-form/submit";
@@ -24,8 +26,6 @@ const PATH = "/api/v1/integrations/website-form/submit";
 /* The dashboard card can print the submit URL against "api-aleesa.ai", which
    does not resolve; api.aleesa.ai is the host that answers. */
 const DEFAULT_API_URL = "https://api.aleesa.ai";
-
-const SITE_URL = "https://bachrob.com.au";
 
 export type ContactLead = {
   name: string;

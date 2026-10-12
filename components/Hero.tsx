@@ -34,13 +34,13 @@ export default function Hero() {
             Ipswich, Queensland · Since 1990
           </div>
           <h1
-            className="br-rise m-0 mb-6 font-serif text-[40px] font-normal leading-[1.1] text-pretty sm:text-[50px] md:text-[58px]"
+            className="br-rise-solid m-0 mb-6 font-serif text-[40px] font-normal leading-[1.1] text-pretty sm:text-[50px] md:text-[58px]"
             style={{ animationDelay: "90ms" }}
           >
             An accounting firm where people come first.
           </h1>
           <p
-            className="br-rise m-0 mb-9 max-w-[600px] text-[18px] leading-[1.65] text-[#D5E0F0] md:text-[20px]"
+            className="br-rise-solid m-0 mb-9 max-w-[600px] text-[18px] leading-[1.65] text-[#D5E0F0] md:text-[20px]"
             style={{ animationDelay: "170ms" }}
           >
             Local Ipswich accountants, auditors and registered tax agents

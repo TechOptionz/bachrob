@@ -20,10 +20,9 @@ import ServiceSubnav from "@/components/service/ServiceSubnav";
 import KeyobCard from "@/components/partner/KeyobCard";
 import ContactCTA from "@/components/ContactCTA";
 
-import { site } from "@/lib/data";
+import { site, SITE_URL } from "@/lib/data";
 import { getService, serviceSlugs, type SectionKey } from "@/lib/services";
 
-const SITE_URL = "https://bachrob.com.au";
 
 /** All nine pages are known at build time, so all nine are statically rendered. */
 export function generateStaticParams() {

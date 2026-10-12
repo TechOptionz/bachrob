@@ -90,7 +90,7 @@ export default function Footer() {
                 <li key={s.slug}>
                   <Link
                     href={`/services/${s.slug}`}
-                    className="transition-colors hover:text-white"
+                    className="text-[#C8D6EB] transition-colors hover:text-white"
                   >
                     {s.name}
                   </Link>
@@ -117,7 +117,7 @@ export default function Footer() {
                 <li key={l.label}>
                   <Link
                     href={l.href}
-                    className="transition-colors hover:text-white"
+                    className="text-[#C8D6EB] transition-colors hover:text-white"
                   >
                     {l.label}
                   </Link>
@@ -140,7 +140,7 @@ export default function Footer() {
                   href={site.maps}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="transition-colors hover:text-white"
+                  className="text-[#C8D6EB] transition-colors hover:text-white"
                 >
                   Level 1, 265 Brisbane Street
                   <br />

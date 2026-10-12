@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/data";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -13,7 +14,6 @@ import ImagePlaceholder from "@/components/service/ImagePlaceholder";
 import KeyobCard from "@/components/partner/KeyobCard";
 import { articles, articleSlugs, getArticle } from "@/lib/articles";
 
-const SITE_URL = "https://bachrob.com.au";
 
 /** Every article is known at build time, so every page is statically rendered. */
 export function generateStaticParams() {
@@ -141,13 +141,13 @@ export default async function ArticlePage({
                 {article.category} &middot; {article.readTime}
               </div>
               <h1
-                className="br-rise m-0 mb-5 font-serif text-[34px] font-normal leading-[1.12] text-pretty text-[#1B2430] sm:text-[42px] md:text-[50px]"
+                className="br-rise-solid m-0 mb-5 font-serif text-[34px] font-normal leading-[1.12] text-pretty text-[#1B2430] sm:text-[42px] md:text-[50px]"
                 style={{ animationDelay: "110ms" }}
               >
                 {article.title}
               </h1>
               <p
-                className="br-rise m-0 max-w-[680px] text-[17.5px] leading-[1.7] text-[#374151] md:text-[19px]"
+                className="br-rise-solid m-0 max-w-[680px] text-[17.5px] leading-[1.7] text-[#374151] md:text-[19px]"
                 style={{ animationDelay: "160ms" }}
               >
                 {article.standfirst}
