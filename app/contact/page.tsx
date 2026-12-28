@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
 import ContactMap from "@/components/ContactMap";
 import PageHero from "@/components/PageHero";
-import ImagePlaceholder from "@/components/service/ImagePlaceholder";
+import HeroPhoto from "@/components/HeroPhoto";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -40,10 +40,9 @@ export default function ContactPage() {
           intro="Whether you have a quick tax question or want to talk through something more involved, give us a call, send a message or drop into the office — we usually respond within one business day."
           cta={false}
           media={
-            <ImagePlaceholder
-              label="Office / reception image"
-              suggestedImage="A welcoming photograph of the reception at Level 1, 265 Brisbane Street, or a team member greeting a client. Approx. 1500×900."
-              alt="The Bachmann Robinson reception in Ipswich"
+            <HeroPhoto
+              src="/images/stock/contact-hero.jpg"
+              alt="A bright, welcoming office reception area"
               aspectRatio="5:3"
             />
           }

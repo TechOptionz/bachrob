@@ -1,7 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
 import CountUp from "./motion/CountUp";
-import Parallax from "./motion/Parallax";
 import Reveal from "./service/Reveal";
 import { services, team } from "@/lib/data";
 
@@ -25,7 +23,7 @@ const figures = [
 export default function About() {
   return (
     <section id="about" className="section scroll-mt-24 bg-[#F1F3F0]">
-      <div className="shell grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] items-center gap-14 lg:grid-cols-[1fr_1.25fr]">
+      <div className="shell grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] items-center gap-14 lg:grid-cols-[1.25fr_1fr]">
         <div>
           <Reveal variant="left">
             <div className="eyebrow mb-[14px] text-[#1E4B8F]">
@@ -49,10 +47,12 @@ export default function About() {
               Self-Managed Super Funds.
             </p>
           </Reveal>
+        </div>
 
-          {/* Figures sit between the copy and the links so the eye has
-              somewhere to land before the calls to action. */}
-          <dl className="m-0 mb-8 mt-9 grid grid-cols-[repeat(auto-fit,minmax(min(128px,100%),1fr))] gap-x-7 gap-y-6 border-t border-[#D8DCE2] pt-7">
+        {/* Figures and links take the second column, so the copy has
+            something to sit against without a photograph. */}
+        <div>
+          <dl className="m-0 mb-8 grid grid-cols-[repeat(auto-fit,minmax(min(128px,100%),1fr))] gap-x-7 gap-y-6 border-t border-[#D8DCE2] pt-7">
             {figures.map((f, i) => (
               <Reveal key={f.label} delay={i * 110} variant="rise">
                 <dt className="sr-only">{f.label}</dt>
@@ -80,36 +80,6 @@ export default function About() {
             </Link>
           </Reveal>
         </div>
-
-        <Reveal variant="scale" delay={80}>
-          {/* The frame clips a deliberately oversized photograph so the
-              parallax travel never exposes an edge. */}
-          <figure className="m-0">
-            {/* 2.6:1 window onto a 2.36:1 panorama. The inner box is sized to
-                the source's own ratio (110.2% of a 2.6:1 frame *is* 2.36:1),
-                so object-cover crops nothing sideways — everyone in the
-                line-up stays in frame — and the parallax travel eats into the
-                ceiling and the table edge instead. The overscan is shallower
-                than elsewhere, hence the shorter travel. */}
-            <div className="relative aspect-[2.6/1] overflow-hidden shadow-[0_24px_60px_-20px_rgba(22,57,110,0.4)]">
-              <Parallax
-                strength={11}
-                className="absolute inset-x-0 -top-[5.1%] h-[110.2%]"
-              >
-                <Image
-                  src="/assets/group-photo-boardroom.jpg"
-                  alt="The Bachmann Robinson team"
-                  fill
-                  sizes="(max-width: 900px) 100vw, 600px"
-                  className="object-cover"
-                />
-              </Parallax>
-            </div>
-            <figcaption className="mt-3 text-[14px] text-[#4B5563]">
-              The Bachmann Robinson team — Level 1, 265 Brisbane Street, Ipswich
-            </figcaption>
-          </figure>
-        </Reveal>
       </div>
     </section>
   );

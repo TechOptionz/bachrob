@@ -8,6 +8,7 @@ import ContactCTA from "@/components/ContactCTA";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/service/Reveal";
 import ImagePlaceholder from "@/components/service/ImagePlaceholder";
+import HeroPhoto from "@/components/HeroPhoto";
 import ServicesIndexNav from "@/components/ServicesIndexNav";
 import KeyobSidebarCard from "@/components/partner/KeyobSidebarCard";
 
@@ -45,11 +46,9 @@ export default function ServicesPage() {
           heading="Everything your finances need, under one roof."
           intro="From simple individual returns to complex business structures, rental properties, defence personnel and self-managed super funds — nine services, one experienced Ipswich team, and no stone left unturned."
           media={
-            <ImagePlaceholder
-              label="Services overview image"
-              suggestedImage="An advisor and client working through documents together at the Ipswich office — warm, professional, approachable. Approx. 1200×900."
-              alt="A Bachmann Robinson accountant working through documents with a client"
-              aspectRatio="4:3"
+            <HeroPhoto
+              src="/images/stock/services-hero.jpg"
+              alt="An accountant working through figures with a client"
             />
           }
         />

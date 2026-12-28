@@ -6,6 +6,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ContactCTA from "@/components/ContactCTA";
 import PageHero from "@/components/PageHero";
+import HeroPhoto from "@/components/HeroPhoto";
 import SectionShell, { SectionHeading } from "@/components/service/SectionShell";
 import Reveal from "@/components/service/Reveal";
 import TeamProfileCard from "@/components/TeamProfileCard";
@@ -58,12 +59,12 @@ export default function TeamPage() {
           eyebrow="Our team"
           heading="The people behind the practice."
           intro="Our team combines deep technical experience with something clients notice from the first phone call — a genuinely client-first approach. Accountants, auditors, SMSF specialists and support staff, all working from one office in the heart of Ipswich."
-          /* The group shot runs full-bleed with the copy pinned along the
-             bottom, so the crop trims ceiling and keeps the faces sitting
-             above the text row. */
-          backgroundSrc="/assets/group-photo-boardroom.jpg"
-          backgroundPosition="center 70%"
-          caption="The Bachmann Robinson team — Level 1, 265 Brisbane Street, Ipswich"
+          media={
+            <HeroPhoto
+              src="/images/stock/team-hero.jpg"
+              alt="Two people shaking hands across an office"
+            />
+          }
         />
 
         {/* B. The roster, split by the three groups the firm works in, so ten

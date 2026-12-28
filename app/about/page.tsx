@@ -8,6 +8,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ContactCTA from "@/components/ContactCTA";
 import PageHero from "@/components/PageHero";
+import HeroPhoto from "@/components/HeroPhoto";
 import SectionShell, { SectionHeading } from "@/components/service/SectionShell";
 import Reveal from "@/components/service/Reveal";
 import ImagePlaceholder from "@/components/service/ImagePlaceholder";
@@ -116,11 +117,9 @@ export default function AboutPage() {
           heading="An accounting firm where people come first."
           intro="Bachmann Robinson is a local Ipswich firm operating since the early 1990s. We combine the technical depth of accountants, auditors and registered tax agents with something rarer — a genuine commitment to the people behind the numbers."
           media={
-            <ImagePlaceholder
-              label="About hero boardroom"
-              suggestedImage="A warm, professional photograph of the Bachmann Robinson office or team at work — natural light, approachable rather than corporate-stocky. Approx. 1200×900."
-              alt="The Bachmann Robinson team meeting in the boardroom"
-              aspectRatio="4:3"
+            <HeroPhoto
+              src="/images/stock/about-hero.jpg"
+              alt="A modern professional office interior"
             />
           }
         />

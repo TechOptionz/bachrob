@@ -9,6 +9,7 @@ import PageHero from "@/components/PageHero";
 import SectionShell, { SectionHeading } from "@/components/service/SectionShell";
 import Reveal from "@/components/service/Reveal";
 import ImagePlaceholder from "@/components/service/ImagePlaceholder";
+import HeroPhoto from "@/components/HeroPhoto";
 import ResourceCard from "@/components/ResourceCard";
 import KeyobCard from "@/components/partner/KeyobCard";
 import { resources } from "@/lib/data";
@@ -120,10 +121,9 @@ export default function ResourcesPage() {
           heading="Insights & resources."
           intro="Good decisions start with good information. Here you'll find practical guidance from our team alongside the ATO tools and calculators we share with clients most often — all in one place."
           media={
-            <ImagePlaceholder
-              label="Resources / insights visual"
-              suggestedImage="An editorial photograph suggesting research or advice — a desk with financial documents, or an advisor explaining figures to a client. Approx. 1500×900."
-              alt="Reviewing financial guidance with an accountant"
+            <HeroPhoto
+              src="/images/stock/resources-hero.jpg"
+              alt="Reviewing and signing financial documents"
               aspectRatio="5:3"
             />
           }

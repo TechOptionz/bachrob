@@ -167,8 +167,16 @@ export default function PageHero({
           <Breadcrumbs items={crumbs} />
         </div>
 
-        <div className="mt-8 grid items-center gap-10 md:mt-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-16">
-          <div>
+        {/* Without media the hero is copy-only: one column, held to a
+            readable measure instead of leaving an empty right-hand half. */}
+        <div
+          className={
+            media
+              ? "mt-8 grid items-center gap-10 md:mt-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-16"
+              : "mt-8 md:mt-10"
+          }
+        >
+          <div className={media ? undefined : "max-w-[820px]"}>
             <div
               className="br-rise eyebrow mb-5 text-[#1E4B8F]"
               style={{ animationDelay: "60ms" }}
@@ -208,12 +216,14 @@ export default function PageHero({
             ) : null}
           </div>
 
-          <div className="br-rise" style={{ animationDelay: "200ms" }}>
-            {media}
-            {caption ? (
-              <div className="mt-3 text-[14px] text-[#4B5563]">{caption}</div>
-            ) : null}
-          </div>
+          {media ? (
+            <div className="br-rise" style={{ animationDelay: "200ms" }}>
+              {media}
+              {caption ? (
+                <div className="mt-3 text-[14px] text-[#4B5563]">{caption}</div>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       </div>
     </header>
