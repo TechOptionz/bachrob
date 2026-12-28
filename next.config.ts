@@ -6,6 +6,13 @@ const nextConfig: NextConfig = {
        stylesheet request that PageSpeed flagged on mobile. */
     inlineCss: true,
   },
+  /* Addresses from the previous site that Google and old links still send
+     people to. Without these they land on the 404 page. */
+  async redirects() {
+    return [
+      { source: "/meet-the-team", destination: "/team", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;
